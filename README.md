@@ -2,9 +2,9 @@
 # Trabalho Prático - Semanas 3 e 4
 
 ## Informações Gerais
-- Nome: 
-- Matricula:
+- Nome: Bruna Batista Scalabrini
+- Matricula: 911285
 
 ## Print da tela da página criada (Curriculum Vitae)
-
+![alt text](image.png)
 `<Coloque aqui o print da tela do Curriculum Vitae>`
